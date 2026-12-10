@@ -3,10 +3,10 @@
 Request module written using the [Go language](https://golang.org).
 This module can be used to make HTTP(S) requests with ThingsDB.
 
+## Installation
+
 > [!NOTE]
 > The latest version of this module requires **ThingsDB v1.13.0** or higher. If you are running an older version of ThingsDB, use module version **`v0.1.3`**.
-
-## Installation
 
 Install the module by running the following command in the `@thingsdb` scope:
 
